@@ -80,3 +80,9 @@ The overall figure combines three exact-match fields with a manually reviewed ne
 
 ## Note
 This project is a demonstration of administrative complaint classification. Generated urgency levels and actions require appropriate human review and must not be used as clinical instructions.
+
+## Day 5 Submission
+
+Project completed as part of the Agentic AI Internship.
+
+GitHub workflow: Feature branch and pull request.
